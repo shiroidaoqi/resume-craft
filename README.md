@@ -1,4 +1,6 @@
-﻿# interactive-resume-builder
+# interactive-resume-builder
+
+**English** | [简体中文](./README.zh-CN.md)
 
 An agent skill that turns a resume (PDF, text, Markdown, Word) into a 6-slide, full-screen interactive online resume built with React, Vite, Tailwind CSS v4, Anime.js and Framer Motion.
 
