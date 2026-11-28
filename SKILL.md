@@ -1,5 +1,5 @@
 ---
-name: interactive-resume-builder
+name: resume-craft
 description: >-
   Use this skill when the user wants to turn a resume (PDF, text, Markdown, or
   Word) into an interactive online resume website. It builds a 6-slide
@@ -9,7 +9,7 @@ description: >-
   It asks the user to pick from six curated color presets before building.
 ---
 
-# Interactive Online Resume Builder
+# Resume Craft (简历工坊)
 
 Turn a static resume into a 6-slide full-screen interactive web resume (React + Vite + Tailwind CSS v4 + Anime.js + Framer Motion + Lucide Icons). Avoid generic dark-neon templates.
 

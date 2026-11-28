@@ -1,119 +1,118 @@
-# interactive-resume-builder
+# resume-craft · 简历工坊
 
-**English** | [简体中文](./README.zh-CN.md)
+**简体中文** | [English](./README.en.md)
 
-An agent skill that turns a resume (PDF, text, Markdown, Word) into a 6-slide, full-screen interactive online resume built with React, Vite, Tailwind CSS v4, Anime.js and Framer Motion.
+一个通用的 Agent Skill：将任意静态简历（PDF、纯文本、Markdown 或 Word）一键构建为基于 **React + Vite + Tailwind CSS v4 + Anime.js + Framer Motion** 的 **6 页全屏交互式在线简历网站**。
 
-一个 Agent Skill：把简历（PDF / 文本 / Markdown / Word）变成 6 页全屏交互式在线简历网站。
+## 核心特性
 
-## Features / 特性
+- **6 页全屏幻灯片交互**：支持键盘 `←` / `→` 翻页、移动端触屏滑动切页，以及内置 **中文 / EN 双语实时切换**
+- **6 套精选浅色预设 + 实时交互选色**：生成前先根据候选人职业推荐最匹配的一套，并支持实时切换或自定义配色
+- **双层景深流动 Canvas 背景**：可根据职业定制飘落的代码片段、行业关键词或法条，自动适配 `prefers-reduced-motion`
+- **3D 动效与数据可视化**：鼠标跟随 3D 倾斜卡片（`TiltCard`）、动态柱状图、弹性展开 6 轴 SVG 雷达图
+- **隐私优先的联系方式**：页面默认不直接暴露手机号与邮箱原文，点击按钮即一键复制并弹出提示
+- **单页 A4 简历 / PDF 导出**：第 1 页和第 6 页均提供单页直观简历弹窗，内置 `@media print` 打印样式支持一键导出 A4 PDF
+- **AI 爬虫友好**：自动生成 `public/llms.txt` 与 `index.html` 中的 Schema.org 结构化元数据
 
-- 6-slide full-screen deck with keyboard navigation and a bilingual 中文 / EN toggle
-- **6 curated light-mode presets**, chosen interactively before the build starts
-- Flowing canvas background (code, industry keywords or statutes), with `prefers-reduced-motion` support
-- 3D mouse-tracking tilt cards, animated bar charts, elastic SVG radar chart
-- Privacy-first contacts: phone and email are never shown, one click copies them
-- Single-page A4 resume view with print / export to PDF
-- `public/llms.txt` and Schema.org JSON-LD for AI crawlers
+## 6 套配色预设
 
-## Presets / 配色预设
-
-| ID | Name | Canvas | Accent | Best for |
+| 编号 | 预设名称 | 画布底色 | 核心强调色 | 最适用人群 |
 | :-- | :-- | :-- | :-- | :-- |
-| A | Neo-Brutalist Swiss Tech | `#f4f6f9` | Cobalt `#1d4ed8` + Cyan `#06b6d4` | Engineers, AI-native, Legal × AI |
-| B | Executive Glassmorphism | `#F4F6F9` | Navy `#1E3A8A → #2563EB` | Corporate counsel, executives, finance, consulting |
-| C | Warm Editorial Paper | `#faf9f5` | Terracotta `#d97757 → #c96442` | Designers, writers, AI researchers, strategy |
-| D | Linen & Forest Botanical | `#f3f4f1` | Forest `#065f46 → #047857` | ESG, compliance, healthcare, architecture |
-| E | Swiss International Signal | `#f7f7f5` | Signal Red `#dc2626` | Architects, litigators, creative directors |
-| F | Quiet Luxury Monochrome | `#F9F8F3` | Burgundy `#5B1E31` | Luxury, art direction, VC/PE, advisory |
+| A | 新粗野瑞士科技风（Neo-Brutalist Swiss Tech） | `#f4f6f9` | 钴蓝 `#1d4ed8` + 电光青 `#06b6d4` | 软件工程师、AI 原生开发者、Legal × AI |
+| B | 高管毛玻璃（Executive Glassmorphism） | `#F4F6F9` | 行政深蓝 `#1E3A8A → #2563EB` | 企业法务、高管、金融、咨询 |
+| C | 暖纸编辑风（Warm Editorial Paper） | `#faf9f5` | 陶土橙 `#d97757 → #c96442` | 产品设计师、内容创作者、AI 研究员、战略 |
+| D | 亚麻森林植物风（Linen & Forest Botanical） | `#f3f4f1` | 森林墨绿 `#065f46 → #047857` | ESG、合规、医疗生物、建筑 |
+| E | 瑞士信号红（Swiss International Signal） | `#f7f7f5` | 信号红 `#dc2626` | 建筑师、工业设计师、诉讼律师、创意总监 |
+| F | 静奢单色（Quiet Luxury Monochrome） | `#F9F8F3` | 深酒红 `#5B1E31` | 奢侈品、艺术指导、VC/PE、精品顾问 |
 
-Custom palettes are supported; see the guardrails in [references/style-presets.md](./references/style-presets.md).
+同样支持自定义配色，具体规范见 [references/style-presets.md](./references/style-presets.md)。
 
-![6 Curated Color Presets](./assets/presets-gallery.png)
+![6 套配色预设总览](./assets/presets-gallery.png)
 
 <details>
-<summary>Individual Preset Previews (A–F)</summary>
+<summary>查看单套预设高清预览图（A–F）</summary>
 
-| Preset A · Neo-Brutalist Swiss Tech | Preset B · Executive Glassmorphism |
+| 预设 A · 新粗野瑞士科技风 | 预设 B · 高管毛玻璃 |
 | :---: | :---: |
 | ![Preset A](./assets/preset-a.png) | ![Preset B](./assets/preset-b.png) |
 
-| Preset C · Warm Editorial Paper | Preset D · Linen & Forest Botanical |
+| 预设 C · 暖纸编辑风 | 预设 D · 亚麻森林风 |
 | :---: | :---: |
 | ![Preset C](./assets/preset-c.png) | ![Preset D](./assets/preset-d.png) |
 
-| Preset E · Swiss International Signal | Preset F · Quiet Luxury Monochrome |
+| 预设 E · 瑞士信号红 | 预设 F · 静奢单色风 |
 | :---: | :---: |
 | ![Preset E](./assets/preset-e.png) | ![Preset F](./assets/preset-f.png) |
 
 </details>
 
-## Install / 安装
+## 安装方式
 
-Copy this folder into your agent's skills directory:
+将本仓库克隆或复制到你的 Agent 技能目录中：
 
-| Agent | Location |
+| Agent 工具 | 安装路径 |
 | :-- | :-- |
-| Antigravity | `~/.agents/skills/interactive-resume-builder/` |
-| Claude Code | `~/.claude/skills/interactive-resume-builder/` |
-| Codex / Cursor / others | `<project>/.agents/skills/interactive-resume-builder/` |
+| Antigravity | `~/.agents/skills/resume-craft/` |
+| Claude Code | `~/.claude/skills/resume-craft/` |
+| Codex | `~/.codex/skills/resume-craft/` |
+| OpenCode | `~/.config/opencode/skills/resume-craft/` |
+| 项目级工作区（Cursor 等） | `<project>/.agents/skills/resume-craft/` |
 
 ```bash
-git clone https://github.com/shiroidaoqi/interactive-resume-builder.git ~/.agents/skills/interactive-resume-builder
+git clone https://github.com/shiroidaoqi/resume-craft.git ~/.agents/skills/resume-craft
 ```
 
-## Usage / 使用
+## 使用方法
 
-Give the agent your resume and say, for example:
+把简历（文本、PDF 或 Word 路径）发给 Agent，并告诉它：
 
-> Use interactive-resume-builder to turn my resume at `./resume.pdf` into an online resume.
+> 用 resume-craft 把我这份简历 `./resume.pdf` 做成一个在线交互简历网站。
 
-The agent reads the resume, asks which preset, language and background motion you want, builds the project, and verifies it in a browser.
+Agent 会先提取简历信息，并在开工前向你确认**配色预设**、**语言版本**与**背景流动内容**，随后自动完成搭建、生产构建及浏览器验证。
 
-## Deploy / 一键上线部署
+## 一键上线部署
 
-The generated site is a static Vite project: `npm run build` outputs `dist/`.
-生成的网站是静态 Vite 项目：`npm run build` 会输出 `dist/`。
+生成的项目是标准 Vite 静态站点，执行 `npm run build` 即可输出 `dist/` 目录：
 
 **Vercel**
 ```text
-1. Import the repo at vercel.com/new (framework: Vite)
-2. Build command: npm run build
-3. Output directory: dist, then click Deploy
+1. 在 vercel.com/new 导入仓库（Framework 选择 Vite）
+2. Build Command 填写 npm run build
+3. Output Directory 填写 dist，点击 Deploy 即可上线
 ```
 
 **Cloudflare Pages**
 ```text
-1. Workers & Pages -> Create -> Pages -> connect your Git repo
-2. Build command: npm run build
-3. Build output directory: dist, then Save and Deploy
+1. 进入 Workers & Pages -> Create -> Pages，连接 Git 仓库
+2. Build command 填写 npm run build
+3. Build output directory 填写 dist，保存并部署
 ```
 
 **GitHub Pages**
 ```text
-1. For a project site (user.github.io/<repo>/), set base: '/<repo>/' in vite.config.ts
-2. Run npm run build and publish dist/ (e.g. via GitHub Actions or the gh-pages branch)
-3. Settings -> Pages -> select the source; user sites (<user>.github.io) keep base: '/'
+1. 若为项目主页 (user.github.io/<repo>/)，先在 vite.config.ts 中设置 base: '/<repo>/'
+2. 运行 npm run build 并将 dist/ 发布至 gh-pages 分支或配置 GitHub Actions
+3. 在仓库 Settings -> Pages 中选择对应发布源即可（个人主页 <user>.github.io 保持 base: '/'）
 ```
 
-## Structure / 目录结构
+## 目录结构
 
 ```text
-interactive-resume-builder/
-├── SKILL.md                      # Skill instructions and workflow
-├── README.md
-├── README.zh-CN.md               # Chinese documentation
-├── LICENSE
-├── assets/                       # Anonymized preset preview screenshots
+resume-craft/
+├── SKILL.md                      # Skill 核心指令与工作流
+├── README.md                     # 简体中文说明文档
+├── README.en.md                  # English documentation
+├── LICENSE                       # MIT 开源协议
+├── assets/                       # 脱敏配色预设预览图
 ├── resources/
-│   ├── resume.schema.ts          # Resume data schema
-│   ├── TiltCard.tsx              # 3D tilt card component
-│   └── FlowingCanvas.tsx         # Flowing canvas background
+│   ├── resume.schema.ts          # 脱敏双语简历数据结构模板
+│   ├── TiltCard.tsx              # 3D 鼠标倾斜卡片组件模板
+│   └── FlowingCanvas.tsx         # 双层景深流动文字 Canvas 模板
 └── references/
-    ├── style-presets.md          # Six presets plus custom palette guardrails
-    └── animation-checklist.md    # Animation patterns and pitfalls
+    ├── style-presets.md          # 6 套预设配色与自定义护栏
+    └── animation-checklist.md    # 动效规范、移动端适配与避坑清单
 ```
 
-## License
+## 开源协议
 
-MIT
+MIT License
