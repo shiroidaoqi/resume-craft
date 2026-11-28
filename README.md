@@ -49,15 +49,6 @@ Give the agent your resume and say, for example:
 
 The agent reads the resume, asks which preset, language and background motion you want, builds the project, and verifies it in a browser.
 
-## Preview / 效果预览
-
-> Screenshots are to be added to the `assets/` folder. / 截图待补充，请放入 `assets/` 目录。
-
-![Hero](./assets/hero.png)
-![Skills & Charts](./assets/skills.png)
-![Experience](./assets/experience.png)
-![A4 Resume / PDF Export](./assets/a4-export.png)
-
 ## Deploy / 一键上线部署
 
 The generated site is a static Vite project: `npm run build` outputs `dist/`.
@@ -91,7 +82,6 @@ interactive-resume-builder/
 ├── SKILL.md                      # Skill instructions and workflow
 ├── README.md
 ├── LICENSE
-├── assets/                       # Preview screenshots (to be added)
 ├── resources/
 │   ├── resume.schema.ts          # Resume data schema
 │   ├── TiltCard.tsx              # 3D tilt card component
