@@ -81,6 +81,7 @@ The generated site is a static Vite project: `npm run build` outputs `dist/`.
 interactive-resume-builder/
 ├── SKILL.md                      # Skill instructions and workflow
 ├── README.md
+├── README.zh-CN.md               # Chinese documentation
 ├── LICENSE
 ├── resources/
 │   ├── resume.schema.ts          # Resume data schema
