@@ -4,11 +4,11 @@ Six curated light-mode presets. Avoid generic dark-neon "AI-slop" templates, and
 
 | ID | Name | Canvas | Accent | Best for |
 | :-- | :-- | :-- | :-- | :-- |
-| A | Neo-Brutalist Swiss Tech | `#f4f6f9` | Cobalt `#1d4ed8` + Cyan `#06b6d4` | Engineers, AI-native, Legal × AI |
-| B | Executive Glassmorphism | `#F4F6F9` | Navy `#1E3A8A → #2563EB` | Corporate counsel, executives, finance, consulting |
+| A | Neo-Brutalist Swiss Tech | `#f4f6f9` | Cobalt `#1d4ed8` + Cyan `#06b6d4` | Engineers, AI-native, Tech & Product builders |
+| B | Executive Glassmorphism | `#F4F6F9` | Navy `#1E3A8A → #2563EB` | Executives, Finance, Consulting, Corporate Counsel |
 | C | Warm Editorial Paper | `#faf9f5` | Terracotta `#d97757 → #c96442` | Product designers, writers, AI researchers, strategy |
 | D | Linen & Forest Botanical | `#f3f4f1` | Forest `#065f46 → #047857` | ESG, compliance, healthcare/biotech, architecture |
-| E | Swiss International Signal | `#f7f7f5` | Signal Red `#dc2626` | Architects, industrial designers, litigators, creative directors |
+| E | Swiss International Signal | `#f7f7f5` | Signal Red `#dc2626` | Architects, industrial designers, creative directors, litigators |
 | F | Quiet Luxury Monochrome | `#F9F8F3` | Burgundy `#5B1E31` | Luxury/fashion, art direction, VC/PE, boutique advisory |
 
 ---
@@ -19,7 +19,7 @@ Six curated light-mode presets. Avoid generic dark-neon "AI-slop" templates, and
 - **Shadows**: hard offset `4px 4px 0 #000`, growing to `10px 10px 0 rgba(0,0,0,0.92)` on `TiltCard` hover
 - **Accents**: Cobalt `#1d4ed8`, Cyan `#06b6d4`, Emerald `#10b981` for copied/verified states
 - **Type**: `Instrument Serif` / `Noto Serif SC` (display), `JetBrains Mono` (badges), `Noto Sans SC` (body)
-- **Chrome**: context-aware `CustomCursor` (`GO`, `VIEW`, `COPY`, `PDF`, `SWITCH`, `NEXT`, `PREV`), 5 low-opacity floating shapes, `FlowingCodeBackground`
+- **Chrome**: context-aware `CustomCursor` (`GO`, `VIEW`, `COPY`, `PDF`, `SWITCH`, `NEXT`, `PREV`), 5 low-opacity floating shapes, and `FlowingCanvas` (`./resources/FlowingCanvas.tsx`) populated with industry-matched tokens
 - **Canvas text colors**: `#1d4ed8`, `#06b6d4`, `#0f172a`
 
 ## Preset B — Executive Glassmorphism
@@ -47,7 +47,7 @@ Six curated light-mode presets. Avoid generic dark-neon "AI-slop" templates, and
     inset 0 1px 1px rgba(255, 255, 255, 0.45);
   ```
 - **Layout**: rounded `2xl`/`3xl` cards, horizontal 4-stage career stepper, vertical + horizontal bar charts, SVG radar with `drop-shadow(0 6px 12px rgba(37, 99, 235, 0.28))`
-- **Canvas**: 2-layer depth-of-field `FlowingStatutesBackground`, text colors `#1E3A8A`, `#475569`, `#0F172A`, `#2563EB`
+- **Canvas**: 2-layer depth-of-field `FlowingCanvas` (`./resources/FlowingCanvas.tsx`) populated dynamically with the candidate's industry terms; text colors `#1E3A8A`, `#475569`, `#0F172A`, `#2563EB`
 
 ## Preset C — Warm Editorial Paper
 - **Canvas**: `#faf9f5` oat cream, optional gradient to `#fdf4ef` / `#f3f0e8`; no grid, faint paper-grain optional

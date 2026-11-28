@@ -33,8 +33,17 @@ Turn a static resume into a 6-slide full-screen interactive web resume (React + 
      - E — Swiss International Signal
      - F — Quiet Luxury Monochrome
    - **Language**: bilingual 中文 / EN toggle (recommended), Chinese only, or English only.
-   - **Background motion**: flowing code, flowing industry keywords/statutes, or plain geometric grid.
+   - **Background motion**: industry-matched flowing canvas tokens (recommended — dynamically derived from the candidate's field), custom keywords, or plain geometric grid (no floating text).
 4. If the user later says the colors look wrong, re-ask with the remaining presets rather than guessing. If they supply their own colors, follow the Custom Palette Guardrails in the presets file.
+
+### Industry-Adaptive Presentation
+Tailor `FlowingCanvas` tokens, Slide 02/03 framing, section labels, and icons to the candidate's real domain — never default to coding or legal jargon for unrelated fields:
+- **Engineering / AI / Data**: code snippets & systems primitives (`async/await`, `O(log n)`, `SQL`, `CI/CD`), architecture & benchmark cards, GitHub/live demo CTAs.
+- **Product / Design / Creative**: design tokens & craft metrics (`8pt Grid`, `Design System`, `UX Flow`, `Typography`), case-study cards & visual hierarchy.
+- **Finance / Consulting / Management**: business & capital metrics (`ARR`, `EBITDA`, `M&A`, `CAGR`, `GTM`), deal/KPI bar charts & horizontal executive stepper.
+- **Healthcare / Biotech / Research / Academia**: clinical & scientific terms (`Clinical Trial`, `Peer-Reviewed`, `GMP`, `R&D Pipeline`), publication/grant highlights.
+- **Legal / Compliance**: governance & statutory concepts (`Governance`, `Compliance`, `Contract Audit`, `Dispute Resolution`), structured dossier timeline.
+- **Other industries** (Marketing, Architecture, Operations, Education, etc.): extract 12–18 authentic domain keywords directly from the user's resume.
 
 ### 2. Scaffold Project
 Create a Vite + React + TypeScript project:
