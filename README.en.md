@@ -4,6 +4,8 @@
 
 An agent skill that turns a resume (PDF, text, Markdown, or Word) into a 6-slide, full-screen interactive online resume built with React, Vite, Tailwind CSS v4, Anime.js and Framer Motion.
 
+![Resume Craft Interactive Demo](./assets/demo-walkthrough.gif)
+
 ## Features
 
 - 6-slide full-screen deck with keyboard navigation, mobile touch swipe, and a bilingual 中文 / EN toggle
@@ -116,7 +118,7 @@ resume-craft/
 ├── README.md                     # Primary Chinese README
 ├── README.en.md                  # English README
 ├── LICENSE
-├── assets/                       # Anonymized preset preview screenshots
+├── assets/                       # Anonymized preset screenshots & demo GIF
 ├── resources/
 │   ├── resume.schema.ts          # Resume data schema
 │   ├── TiltCard.tsx              # 3D tilt card component

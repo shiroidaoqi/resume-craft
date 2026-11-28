@@ -4,6 +4,8 @@
 
 一个通用的 Agent Skill：将任意静态简历（PDF、纯文本、Markdown 或 Word）一键构建为基于 **React + Vite + Tailwind CSS v4 + Anime.js + Framer Motion** 的 **6 页全屏交互式在线简历网站**。
 
+![Resume Craft 交互演示](./assets/demo-walkthrough.gif)
+
 ## 核心特性
 
 - **6 页全屏幻灯片交互**：支持键盘 `←` / `→` 翻页、移动端触屏滑动切页，以及内置 **中文 / EN 双语实时切换**
@@ -116,7 +118,7 @@ resume-craft/
 ├── README.md                     # 简体中文说明文档
 ├── README.en.md                  # English documentation
 ├── LICENSE                       # MIT 开源协议
-├── assets/                       # 脱敏配色预设预览图
+├── assets/                       # 脱敏配色预设预览图与交互演示 GIF
 ├── resources/
 │   ├── resume.schema.ts          # 脱敏双语简历数据结构模板
 │   ├── TiltCard.tsx              # 3D 鼠标倾斜卡片组件模板
