@@ -27,6 +27,25 @@
 
 同样支持自定义配色，具体规范见 [references/style-presets.md](./references/style-presets.md)。
 
+![6 套配色预设总览](./assets/presets-gallery.png)
+
+<details>
+<summary>查看单套预设高清预览图（A–F）</summary>
+
+| 预设 A · 新粗野瑞士科技风 | 预设 B · 高管毛玻璃 |
+| :---: | :---: |
+| ![Preset A](./assets/preset-a.png) | ![Preset B](./assets/preset-b.png) |
+
+| 预设 C · 暖纸编辑风 | 预设 D · 亚麻森林风 |
+| :---: | :---: |
+| ![Preset C](./assets/preset-c.png) | ![Preset D](./assets/preset-d.png) |
+
+| 预设 E · 瑞士信号红 | 预设 F · 静奢单色风 |
+| :---: | :---: |
+| ![Preset E](./assets/preset-e.png) | ![Preset F](./assets/preset-f.png) |
+
+</details>
+
 ## 安装方式
 
 将本仓库克隆或复制到你的 Agent 技能目录中：
@@ -84,6 +103,7 @@ interactive-resume-builder/
 ├── README.md                     # 英文/双语说明文档
 ├── README.zh-CN.md               # 简体中文说明文档
 ├── LICENSE                       # MIT 开源协议
+├── assets/                       # 脱敏配色预设预览图
 ├── resources/
 │   ├── resume.schema.ts          # 脱敏双语简历数据结构模板
 │   ├── TiltCard.tsx              # 3D 鼠标倾斜卡片组件模板

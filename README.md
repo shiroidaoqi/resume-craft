@@ -29,6 +29,25 @@ An agent skill that turns a resume (PDF, text, Markdown, Word) into a 6-slide, f
 
 Custom palettes are supported; see the guardrails in [references/style-presets.md](./references/style-presets.md).
 
+![6 Curated Color Presets](./assets/presets-gallery.png)
+
+<details>
+<summary>Individual Preset Previews (A–F)</summary>
+
+| Preset A · Neo-Brutalist Swiss Tech | Preset B · Executive Glassmorphism |
+| :---: | :---: |
+| ![Preset A](./assets/preset-a.png) | ![Preset B](./assets/preset-b.png) |
+
+| Preset C · Warm Editorial Paper | Preset D · Linen & Forest Botanical |
+| :---: | :---: |
+| ![Preset C](./assets/preset-c.png) | ![Preset D](./assets/preset-d.png) |
+
+| Preset E · Swiss International Signal | Preset F · Quiet Luxury Monochrome |
+| :---: | :---: |
+| ![Preset E](./assets/preset-e.png) | ![Preset F](./assets/preset-f.png) |
+
+</details>
+
 ## Install / 安装
 
 Copy this folder into your agent's skills directory:
@@ -85,6 +104,7 @@ interactive-resume-builder/
 ├── README.md
 ├── README.zh-CN.md               # Chinese documentation
 ├── LICENSE
+├── assets/                       # Anonymized preset preview screenshots
 ├── resources/
 │   ├── resume.schema.ts          # Resume data schema
 │   ├── TiltCard.tsx              # 3D tilt card component
